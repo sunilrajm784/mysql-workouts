@@ -1,8 +1,7 @@
 # MySQL Data Analysis Practice
 
 This repository contains MySQL practice files and data analysis projects.
-It focuses on writing efficient SQL queries to analyze structured data
-and solve real-world business problems.
+It focuses on writing efficient SQL queries to analyze structured data.
 
 ---
 
