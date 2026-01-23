@@ -1,4 +1,7 @@
+DQL (Data Query Language) is a subcategory of SQL commands used specifically for retrieving data from a database
+  
 create database clgrecords;
+
 use clgrecords;
 create table clgrecord(
 id int,
