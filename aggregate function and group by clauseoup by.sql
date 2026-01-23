@@ -1,3 +1,7 @@
+In MySQL, COUNT(), SUM(), AVG(), MAX(), and MIN() are aggregate functions used to perform calculations on a set of values (a column) and return a single result. 
+These functions are commonly used with the SELECT statement and can be combined with the GROUP BY clause to summarize data for specific categories. 
+
+
 create database productinfo;
 use productinfo;
 create table p_info(
