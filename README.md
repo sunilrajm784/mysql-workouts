@@ -28,17 +28,3 @@ and solve real-world business problems.
 
 ---
 
-## Sample Queries
-
-```sql
--- Total sales by category
-SELECT category, SUM(sales) AS total_sales
-FROM orders
-GROUP BY category;
-
--- Top 5 customers by total revenue
-SELECT customer_id, SUM(amount) AS revenue
-FROM payments
-GROUP BY customer_id
-ORDER BY revenue DESC
-LIMIT 5;
